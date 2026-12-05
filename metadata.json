@@ -1,0 +1,6 @@
+{
+  "name": "Rainwater Harvesting Potential Calculator",
+  "description": "Environmental engineering dashboard for rooftop rainwater harvesting estimation, surface comparison, historical rainfall lookup, tank sizing, cost estimation, and PDF/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
